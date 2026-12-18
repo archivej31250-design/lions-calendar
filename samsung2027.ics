@@ -22,7 +22,6 @@ DTSTART;TZID=Asia/Seoul:20270320T140000
 DTEND;TZID=Asia/Seoul:20270320T170000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270321@lions
@@ -31,7 +30,6 @@ DTSTART;TZID=Asia/Seoul:20270321T140000
 DTEND;TZID=Asia/Seoul:20270321T170000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270323@lions
@@ -40,7 +38,6 @@ DTSTART;TZID=Asia/Seoul:20270323T183000
 DTEND;TZID=Asia/Seoul:20270323T213000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270324@lions
@@ -49,7 +46,6 @@ DTSTART;TZID=Asia/Seoul:20270324T183000
 DTEND;TZID=Asia/Seoul:20270324T213000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270325@lions
@@ -58,7 +54,6 @@ DTSTART;TZID=Asia/Seoul:20270325T183000
 DTEND;TZID=Asia/Seoul:20270325T213000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270326@lions
@@ -67,7 +62,6 @@ DTSTART;TZID=Asia/Seoul:20270326T183000
 DTEND;TZID=Asia/Seoul:20270326T213000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270327@lions
@@ -76,7 +70,6 @@ DTSTART;TZID=Asia/Seoul:20270327T170000
 DTEND;TZID=Asia/Seoul:20270327T200000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270328@lions
@@ -85,7 +78,6 @@ DTSTART;TZID=Asia/Seoul:20270328T140000
 DTEND;TZID=Asia/Seoul:20270328T170000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270330@lions
@@ -94,7 +86,6 @@ DTSTART;TZID=Asia/Seoul:20270330T183000
 DTEND;TZID=Asia/Seoul:20270330T213000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270331@lions
@@ -103,7 +94,6 @@ DTSTART;TZID=Asia/Seoul:20270331T183000
 DTEND;TZID=Asia/Seoul:20270331T213000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270401@lions
@@ -112,7 +102,6 @@ DTSTART;TZID=Asia/Seoul:20270401T183000
 DTEND;TZID=Asia/Seoul:20270401T213000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270402@lions
@@ -121,7 +110,6 @@ DTSTART;TZID=Asia/Seoul:20270402T183000
 DTEND;TZID=Asia/Seoul:20270402T213000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270403@lions
@@ -130,7 +118,6 @@ DTSTART;TZID=Asia/Seoul:20270403T170000
 DTEND;TZID=Asia/Seoul:20270403T200000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270404@lions
@@ -139,7 +126,6 @@ DTSTART;TZID=Asia/Seoul:20270404T140000
 DTEND;TZID=Asia/Seoul:20270404T170000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270406@lions
@@ -148,7 +134,6 @@ DTSTART;TZID=Asia/Seoul:20270406T183000
 DTEND;TZID=Asia/Seoul:20270406T213000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270407@lions
@@ -157,7 +142,6 @@ DTSTART;TZID=Asia/Seoul:20270407T183000
 DTEND;TZID=Asia/Seoul:20270407T213000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270408@lions
@@ -166,7 +150,6 @@ DTSTART;TZID=Asia/Seoul:20270408T183000
 DTEND;TZID=Asia/Seoul:20270408T213000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270409@lions
@@ -175,7 +158,6 @@ DTSTART;TZID=Asia/Seoul:20270409T183000
 DTEND;TZID=Asia/Seoul:20270409T213000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270410@lions
@@ -184,7 +166,6 @@ DTSTART;TZID=Asia/Seoul:20270410T170000
 DTEND;TZID=Asia/Seoul:20270410T200000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270411@lions
@@ -193,7 +174,6 @@ DTSTART;TZID=Asia/Seoul:20270411T140000
 DTEND;TZID=Asia/Seoul:20270411T170000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270413@lions
@@ -202,7 +182,6 @@ DTSTART;TZID=Asia/Seoul:20270413T183000
 DTEND;TZID=Asia/Seoul:20270413T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270414@lions
@@ -211,7 +190,6 @@ DTSTART;TZID=Asia/Seoul:20270414T183000
 DTEND;TZID=Asia/Seoul:20270414T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270415@lions
@@ -220,7 +198,6 @@ DTSTART;TZID=Asia/Seoul:20270415T183000
 DTEND;TZID=Asia/Seoul:20270415T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270416@lions
@@ -229,7 +206,6 @@ DTSTART;TZID=Asia/Seoul:20270416T183000
 DTEND;TZID=Asia/Seoul:20270416T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270417@lions
@@ -238,7 +214,6 @@ DTSTART;TZID=Asia/Seoul:20270417T170000
 DTEND;TZID=Asia/Seoul:20270417T200000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270418@lions
@@ -247,7 +222,6 @@ DTSTART;TZID=Asia/Seoul:20270418T140000
 DTEND;TZID=Asia/Seoul:20270418T170000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270420@lions
@@ -256,7 +230,6 @@ DTSTART;TZID=Asia/Seoul:20270420T183000
 DTEND;TZID=Asia/Seoul:20270420T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270421@lions
@@ -265,7 +238,6 @@ DTSTART;TZID=Asia/Seoul:20270421T183000
 DTEND;TZID=Asia/Seoul:20270421T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270422@lions
@@ -274,7 +246,6 @@ DTSTART;TZID=Asia/Seoul:20270422T183000
 DTEND;TZID=Asia/Seoul:20270422T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270423@lions
@@ -283,7 +254,6 @@ DTSTART;TZID=Asia/Seoul:20270423T183000
 DTEND;TZID=Asia/Seoul:20270423T213000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270424@lions
@@ -292,7 +262,6 @@ DTSTART;TZID=Asia/Seoul:20270424T170000
 DTEND;TZID=Asia/Seoul:20270424T200000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270425@lions
@@ -301,7 +270,6 @@ DTSTART;TZID=Asia/Seoul:20270425T140000
 DTEND;TZID=Asia/Seoul:20270425T170000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270427@lions
@@ -310,7 +278,6 @@ DTSTART;TZID=Asia/Seoul:20270427T183000
 DTEND;TZID=Asia/Seoul:20270427T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270428@lions
@@ -319,7 +286,6 @@ DTSTART;TZID=Asia/Seoul:20270428T183000
 DTEND;TZID=Asia/Seoul:20270428T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270429@lions
@@ -328,7 +294,6 @@ DTSTART;TZID=Asia/Seoul:20270429T183000
 DTEND;TZID=Asia/Seoul:20270429T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270430@lions
@@ -337,7 +302,6 @@ DTSTART;TZID=Asia/Seoul:20270430T183000
 DTEND;TZID=Asia/Seoul:20270430T213000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270501@lions
@@ -346,7 +310,6 @@ DTSTART;TZID=Asia/Seoul:20270501T170000
 DTEND;TZID=Asia/Seoul:20270501T200000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270502@lions
@@ -355,7 +318,6 @@ DTSTART;TZID=Asia/Seoul:20270502T140000
 DTEND;TZID=Asia/Seoul:20270502T170000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270504@lions
@@ -364,7 +326,6 @@ DTSTART;TZID=Asia/Seoul:20270504T183000
 DTEND;TZID=Asia/Seoul:20270504T213000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270505@lions
@@ -373,7 +334,6 @@ DTSTART;TZID=Asia/Seoul:20270505T140000
 DTEND;TZID=Asia/Seoul:20270505T170000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270506@lions
@@ -382,7 +342,6 @@ DTSTART;TZID=Asia/Seoul:20270506T183000
 DTEND;TZID=Asia/Seoul:20270506T213000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270507@lions
@@ -391,7 +350,6 @@ DTSTART;TZID=Asia/Seoul:20270507T183000
 DTEND;TZID=Asia/Seoul:20270507T213000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270508@lions
@@ -400,7 +358,6 @@ DTSTART;TZID=Asia/Seoul:20270508T170000
 DTEND;TZID=Asia/Seoul:20270508T200000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270509@lions
@@ -409,7 +366,6 @@ DTSTART;TZID=Asia/Seoul:20270509T140000
 DTEND;TZID=Asia/Seoul:20270509T170000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270511@lions
@@ -418,7 +374,6 @@ DTSTART;TZID=Asia/Seoul:20270511T183000
 DTEND;TZID=Asia/Seoul:20270511T213000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270512@lions
@@ -427,7 +382,6 @@ DTSTART;TZID=Asia/Seoul:20270512T183000
 DTEND;TZID=Asia/Seoul:20270512T213000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270513@lions
@@ -436,7 +390,6 @@ DTSTART;TZID=Asia/Seoul:20270513T140000
 DTEND;TZID=Asia/Seoul:20270513T170000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270514@lions
@@ -445,7 +398,6 @@ DTSTART;TZID=Asia/Seoul:20270514T183000
 DTEND;TZID=Asia/Seoul:20270514T213000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270515@lions
@@ -454,7 +406,6 @@ DTSTART;TZID=Asia/Seoul:20270515T180000
 DTEND;TZID=Asia/Seoul:20270515T210000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270516@lions
@@ -463,7 +414,6 @@ DTSTART;TZID=Asia/Seoul:20270516T140000
 DTEND;TZID=Asia/Seoul:20270516T170000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270518@lions
@@ -472,7 +422,6 @@ DTSTART;TZID=Asia/Seoul:20270518T183000
 DTEND;TZID=Asia/Seoul:20270518T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270519@lions
@@ -481,7 +430,6 @@ DTSTART;TZID=Asia/Seoul:20270519T183000
 DTEND;TZID=Asia/Seoul:20270519T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270520@lions
@@ -490,7 +438,6 @@ DTSTART;TZID=Asia/Seoul:20270520T183000
 DTEND;TZID=Asia/Seoul:20270520T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270521@lions
@@ -499,7 +446,6 @@ DTSTART;TZID=Asia/Seoul:20270521T183000
 DTEND;TZID=Asia/Seoul:20270521T213000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270522@lions
@@ -508,7 +454,6 @@ DTSTART;TZID=Asia/Seoul:20270522T170000
 DTEND;TZID=Asia/Seoul:20270522T200000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270523@lions
@@ -517,7 +462,6 @@ DTSTART;TZID=Asia/Seoul:20270523T140000
 DTEND;TZID=Asia/Seoul:20270523T170000
 SUMMARY:⚾ 삼성 vs SSG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270525@lions
@@ -526,7 +470,6 @@ DTSTART;TZID=Asia/Seoul:20270525T183000
 DTEND;TZID=Asia/Seoul:20270525T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270526@lions
@@ -535,7 +478,6 @@ DTSTART;TZID=Asia/Seoul:20270526T183000
 DTEND;TZID=Asia/Seoul:20270526T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270527@lions
@@ -544,7 +486,6 @@ DTSTART;TZID=Asia/Seoul:20270527T183000
 DTEND;TZID=Asia/Seoul:20270527T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270528@lions
@@ -553,7 +494,6 @@ DTSTART;TZID=Asia/Seoul:20270528T183000
 DTEND;TZID=Asia/Seoul:20270528T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270529@lions
@@ -562,7 +502,6 @@ DTSTART;TZID=Asia/Seoul:20270529T170000
 DTEND;TZID=Asia/Seoul:20270529T200000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270530@lions
@@ -571,7 +510,6 @@ DTSTART;TZID=Asia/Seoul:20270530T140000
 DTEND;TZID=Asia/Seoul:20270530T170000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270601@lions
@@ -580,7 +518,6 @@ DTSTART;TZID=Asia/Seoul:20270601T183000
 DTEND;TZID=Asia/Seoul:20270601T213000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270602@lions
@@ -589,7 +526,6 @@ DTSTART;TZID=Asia/Seoul:20270602T183000
 DTEND;TZID=Asia/Seoul:20270602T213000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270603@lions
@@ -598,7 +534,6 @@ DTSTART;TZID=Asia/Seoul:20270603T183000
 DTEND;TZID=Asia/Seoul:20270603T213000
 SUMMARY:⚾ 삼성 @ NC (원정)
 LOCATION:창원NC파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270604@lions
@@ -607,7 +542,6 @@ DTSTART;TZID=Asia/Seoul:20270604T183000
 DTEND;TZID=Asia/Seoul:20270604T213000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270605@lions
@@ -616,7 +550,6 @@ DTSTART;TZID=Asia/Seoul:20270605T180000
 DTEND;TZID=Asia/Seoul:20270605T210000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270606@lions
@@ -625,7 +558,6 @@ DTSTART;TZID=Asia/Seoul:20270606T180000
 DTEND;TZID=Asia/Seoul:20270606T210000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270608@lions
@@ -634,7 +566,6 @@ DTSTART;TZID=Asia/Seoul:20270608T183000
 DTEND;TZID=Asia/Seoul:20270608T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270609@lions
@@ -643,7 +574,6 @@ DTSTART;TZID=Asia/Seoul:20270609T183000
 DTEND;TZID=Asia/Seoul:20270609T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270610@lions
@@ -652,7 +582,6 @@ DTSTART;TZID=Asia/Seoul:20270610T183000
 DTEND;TZID=Asia/Seoul:20270610T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270611@lions
@@ -661,7 +590,6 @@ DTSTART;TZID=Asia/Seoul:20270611T183000
 DTEND;TZID=Asia/Seoul:20270611T213000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270612@lions
@@ -670,7 +598,6 @@ DTSTART;TZID=Asia/Seoul:20270612T180000
 DTEND;TZID=Asia/Seoul:20270612T210000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270613@lions
@@ -679,7 +606,6 @@ DTSTART;TZID=Asia/Seoul:20270613T180000
 DTEND;TZID=Asia/Seoul:20270613T210000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270615@lions
@@ -688,7 +614,6 @@ DTSTART;TZID=Asia/Seoul:20270615T183000
 DTEND;TZID=Asia/Seoul:20270615T213000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270616@lions
@@ -697,7 +622,6 @@ DTSTART;TZID=Asia/Seoul:20270616T183000
 DTEND;TZID=Asia/Seoul:20270616T213000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270617@lions
@@ -706,7 +630,6 @@ DTSTART;TZID=Asia/Seoul:20270617T183000
 DTEND;TZID=Asia/Seoul:20270617T213000
 SUMMARY:⚾ 삼성 vs KT (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270618@lions
@@ -715,7 +638,6 @@ DTSTART;TZID=Asia/Seoul:20270618T183000
 DTEND;TZID=Asia/Seoul:20270618T213000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270619@lions
@@ -724,7 +646,6 @@ DTSTART;TZID=Asia/Seoul:20270619T180000
 DTEND;TZID=Asia/Seoul:20270619T210000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270620@lions
@@ -733,7 +654,6 @@ DTSTART;TZID=Asia/Seoul:20270620T180000
 DTEND;TZID=Asia/Seoul:20270620T210000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270622@lions
@@ -742,7 +662,6 @@ DTSTART;TZID=Asia/Seoul:20270622T183000
 DTEND;TZID=Asia/Seoul:20270622T213000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270623@lions
@@ -751,7 +670,6 @@ DTSTART;TZID=Asia/Seoul:20270623T183000
 DTEND;TZID=Asia/Seoul:20270623T213000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270624@lions
@@ -760,7 +678,6 @@ DTSTART;TZID=Asia/Seoul:20270624T183000
 DTEND;TZID=Asia/Seoul:20270624T213000
 SUMMARY:⚾ 삼성 vs 두산 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270625@lions
@@ -769,7 +686,6 @@ DTSTART;TZID=Asia/Seoul:20270625T183000
 DTEND;TZID=Asia/Seoul:20270625T213000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270626@lions
@@ -778,7 +694,6 @@ DTSTART;TZID=Asia/Seoul:20270626T180000
 DTEND;TZID=Asia/Seoul:20270626T210000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270627@lions
@@ -787,7 +702,6 @@ DTSTART;TZID=Asia/Seoul:20270627T180000
 DTEND;TZID=Asia/Seoul:20270627T210000
 SUMMARY:⚾ 삼성 @ KIA (원정)
 LOCATION:광주-기아 챔피언스 필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270629@lions
@@ -796,7 +710,6 @@ DTSTART;TZID=Asia/Seoul:20270629T183000
 DTEND;TZID=Asia/Seoul:20270629T213000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270630@lions
@@ -805,7 +718,6 @@ DTSTART;TZID=Asia/Seoul:20270630T183000
 DTEND;TZID=Asia/Seoul:20270630T213000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270701@lions
@@ -814,7 +726,6 @@ DTSTART;TZID=Asia/Seoul:20270701T183000
 DTEND;TZID=Asia/Seoul:20270701T213000
 SUMMARY:⚾ 삼성 @ 키움 (원정)
 LOCATION:고척스카이돔
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270708@lions
@@ -823,7 +734,6 @@ DTSTART;TZID=Asia/Seoul:20270708T183000
 DTEND;TZID=Asia/Seoul:20270708T213000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270709@lions
@@ -832,7 +742,6 @@ DTSTART;TZID=Asia/Seoul:20270709T183000
 DTEND;TZID=Asia/Seoul:20270709T213000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270710@lions
@@ -841,7 +750,6 @@ DTSTART;TZID=Asia/Seoul:20270710T180000
 DTEND;TZID=Asia/Seoul:20270710T210000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270711@lions
@@ -850,7 +758,6 @@ DTSTART;TZID=Asia/Seoul:20270711T180000
 DTEND;TZID=Asia/Seoul:20270711T210000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270713@lions
@@ -859,7 +766,6 @@ DTSTART;TZID=Asia/Seoul:20270713T183000
 DTEND;TZID=Asia/Seoul:20270713T213000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270714@lions
@@ -868,7 +774,6 @@ DTSTART;TZID=Asia/Seoul:20270714T183000
 DTEND;TZID=Asia/Seoul:20270714T213000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270715@lions
@@ -877,7 +782,6 @@ DTSTART;TZID=Asia/Seoul:20270715T183000
 DTEND;TZID=Asia/Seoul:20270715T213000
 SUMMARY:⚾ 삼성 vs 한화 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270716@lions
@@ -886,7 +790,6 @@ DTSTART;TZID=Asia/Seoul:20270716T183000
 DTEND;TZID=Asia/Seoul:20270716T213000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270717@lions
@@ -895,7 +798,6 @@ DTSTART;TZID=Asia/Seoul:20270717T180000
 DTEND;TZID=Asia/Seoul:20270717T210000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270718@lions
@@ -904,7 +806,6 @@ DTSTART;TZID=Asia/Seoul:20270718T180000
 DTEND;TZID=Asia/Seoul:20270718T210000
 SUMMARY:⚾ 삼성 @ LG (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270720@lions
@@ -913,7 +814,6 @@ DTSTART;TZID=Asia/Seoul:20270720T183000
 DTEND;TZID=Asia/Seoul:20270720T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270721@lions
@@ -922,7 +822,6 @@ DTSTART;TZID=Asia/Seoul:20270721T183000
 DTEND;TZID=Asia/Seoul:20270721T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270722@lions
@@ -931,7 +830,6 @@ DTSTART;TZID=Asia/Seoul:20270722T183000
 DTEND;TZID=Asia/Seoul:20270722T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270723@lions
@@ -940,7 +838,6 @@ DTSTART;TZID=Asia/Seoul:20270723T183000
 DTEND;TZID=Asia/Seoul:20270723T213000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270724@lions
@@ -949,7 +846,6 @@ DTSTART;TZID=Asia/Seoul:20270724T180000
 DTEND;TZID=Asia/Seoul:20270724T210000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270725@lions
@@ -958,7 +854,6 @@ DTSTART;TZID=Asia/Seoul:20270725T180000
 DTEND;TZID=Asia/Seoul:20270725T210000
 SUMMARY:⚾ 삼성 vs 롯데 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270727@lions
@@ -967,7 +862,6 @@ DTSTART;TZID=Asia/Seoul:20270727T183000
 DTEND;TZID=Asia/Seoul:20270727T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270728@lions
@@ -976,7 +870,6 @@ DTSTART;TZID=Asia/Seoul:20270728T183000
 DTEND;TZID=Asia/Seoul:20270728T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270729@lions
@@ -985,7 +878,6 @@ DTSTART;TZID=Asia/Seoul:20270729T183000
 DTEND;TZID=Asia/Seoul:20270729T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270730@lions
@@ -994,7 +886,6 @@ DTSTART;TZID=Asia/Seoul:20270730T183000
 DTEND;TZID=Asia/Seoul:20270730T213000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270731@lions
@@ -1003,7 +894,6 @@ DTSTART;TZID=Asia/Seoul:20270731T180000
 DTEND;TZID=Asia/Seoul:20270731T210000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270801@lions
@@ -1012,7 +902,6 @@ DTSTART;TZID=Asia/Seoul:20270801T180000
 DTEND;TZID=Asia/Seoul:20270801T210000
 SUMMARY:⚾ 삼성 @ 두산 (원정)
 LOCATION:서울 잠실
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270803@lions
@@ -1021,7 +910,6 @@ DTSTART;TZID=Asia/Seoul:20270803T183000
 DTEND;TZID=Asia/Seoul:20270803T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270804@lions
@@ -1030,7 +918,6 @@ DTSTART;TZID=Asia/Seoul:20270804T183000
 DTEND;TZID=Asia/Seoul:20270804T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270805@lions
@@ -1039,7 +926,6 @@ DTSTART;TZID=Asia/Seoul:20270805T183000
 DTEND;TZID=Asia/Seoul:20270805T213000
 SUMMARY:⚾ 삼성 @ KT (원정)
 LOCATION:수원 KT위즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270806@lions
@@ -1048,7 +934,6 @@ DTSTART;TZID=Asia/Seoul:20270806T183000
 DTEND;TZID=Asia/Seoul:20270806T213000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270807@lions
@@ -1057,7 +942,6 @@ DTSTART;TZID=Asia/Seoul:20270807T180000
 DTEND;TZID=Asia/Seoul:20270807T210000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270808@lions
@@ -1066,7 +950,6 @@ DTSTART;TZID=Asia/Seoul:20270808T180000
 DTEND;TZID=Asia/Seoul:20270808T210000
 SUMMARY:⚾ 삼성 vs KIA (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270810@lions
@@ -1075,7 +958,6 @@ DTSTART;TZID=Asia/Seoul:20270810T183000
 DTEND;TZID=Asia/Seoul:20270810T213000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270811@lions
@@ -1084,7 +966,6 @@ DTSTART;TZID=Asia/Seoul:20270811T183000
 DTEND;TZID=Asia/Seoul:20270811T213000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270812@lions
@@ -1093,7 +974,6 @@ DTSTART;TZID=Asia/Seoul:20270812T183000
 DTEND;TZID=Asia/Seoul:20270812T213000
 SUMMARY:⚾ 삼성 vs NC (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270813@lions
@@ -1102,7 +982,6 @@ DTSTART;TZID=Asia/Seoul:20270813T183000
 DTEND;TZID=Asia/Seoul:20270813T213000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270814@lions
@@ -1111,7 +990,6 @@ DTSTART;TZID=Asia/Seoul:20270814T180000
 DTEND;TZID=Asia/Seoul:20270814T210000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270815@lions
@@ -1120,7 +998,6 @@ DTSTART;TZID=Asia/Seoul:20270815T180000
 DTEND;TZID=Asia/Seoul:20270815T210000
 SUMMARY:⚾ 삼성 @ 한화 (원정)
 LOCATION:대전 한화생명볼파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270817@lions
@@ -1129,7 +1006,6 @@ DTSTART;TZID=Asia/Seoul:20270817T183000
 DTEND;TZID=Asia/Seoul:20270817T213000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270818@lions
@@ -1138,7 +1014,6 @@ DTSTART;TZID=Asia/Seoul:20270818T183000
 DTEND;TZID=Asia/Seoul:20270818T213000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270819@lions
@@ -1147,7 +1022,6 @@ DTSTART;TZID=Asia/Seoul:20270819T183000
 DTEND;TZID=Asia/Seoul:20270819T213000
 SUMMARY:⚾ 삼성 vs 키움 (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270820@lions
@@ -1156,7 +1030,6 @@ DTSTART;TZID=Asia/Seoul:20270820T183000
 DTEND;TZID=Asia/Seoul:20270820T213000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270821@lions
@@ -1165,7 +1038,6 @@ DTSTART;TZID=Asia/Seoul:20270821T180000
 DTEND;TZID=Asia/Seoul:20270821T210000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270822@lions
@@ -1174,7 +1046,6 @@ DTSTART;TZID=Asia/Seoul:20270822T180000
 DTEND;TZID=Asia/Seoul:20270822T210000
 SUMMARY:⚾ 삼성 vs LG (홈)
 LOCATION:대구 삼성라이온즈파크
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270824@lions
@@ -1183,7 +1054,6 @@ DTSTART;TZID=Asia/Seoul:20270824T183000
 DTEND;TZID=Asia/Seoul:20270824T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270825@lions
@@ -1192,7 +1062,6 @@ DTSTART;TZID=Asia/Seoul:20270825T183000
 DTEND;TZID=Asia/Seoul:20270825T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270826@lions
@@ -1201,7 +1070,6 @@ DTSTART;TZID=Asia/Seoul:20270826T183000
 DTEND;TZID=Asia/Seoul:20270826T213000
 SUMMARY:⚾ 삼성 @ SSG (원정)
 LOCATION:인천 SSG랜더스필드
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270827@lions
@@ -1210,7 +1078,6 @@ DTSTART;TZID=Asia/Seoul:20270827T183000
 DTEND;TZID=Asia/Seoul:20270827T213000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270828@lions
@@ -1219,7 +1086,6 @@ DTSTART;TZID=Asia/Seoul:20270828T180000
 DTEND;TZID=Asia/Seoul:20270828T210000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung2027-20270829@lions
@@ -1228,6 +1094,5 @@ DTSTART;TZID=Asia/Seoul:20270829T180000
 DTEND;TZID=Asia/Seoul:20270829T210000
 SUMMARY:⚾ 삼성 @ 롯데 (원정)
 LOCATION:부산 사직야구장
-DESCRIPTION:2027 KBO 정규시즌 (2026.12.18 발표 기준). 경기시간은 KBO 기본 편성 기준이며 중계 편성에 따라 바뀔 수 있음.
 END:VEVENT
 END:VCALENDAR
